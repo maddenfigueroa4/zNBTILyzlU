@@ -1,0 +1,14 @@
+import random
+
+# Tạo một list chứa 10 số ngẫu nhiên từ 1 đến 100
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Sắp xếp list theo thứ tự tăng dần
+numbers.sort()
+
+# Tính tổng các số trong list
+total = sum(numbers)
+
+# In ra list và tổng của chúng
+print("List of numbers:", numbers)
+print("Total sum of numbers:", total)
